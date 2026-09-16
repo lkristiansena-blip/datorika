@@ -4,13 +4,34 @@
 <title>Speles Nosaukums</title>
 </head>
 <body>
-
-<h1>Speles Nosaukums</h1>
+<h1>Mana spēle</h1>
 <p>Spēles mērķis ir darīt lietas.</p>
 <ul>
   <li>Spēles noteikumi 1</li>
   <li>Spēles noteikumi 2</li>
   <li>Spēles noteikumi 3</li>
 </ul>
+<section id="sakums">
+  <h2>Sākuma ekrāns</h2>
+  <button onclick="paraditSpeli()">Sākt spēli</button>
+</section>
+<section id="laukums" hidden>
+  <h2>Spēles ekrāns</h2>
+  <p>Punkti: 0</p>
+  <p>Šeit es ierakstītu spēlētaju, ja man būtu idejas.</p>
+  <button onclick="paraditSakumu()">Atpakaļ</button>
+</section>
+<script>
+// Gatavā palīdzība pogām. Šodien maini lapas tekstu un izvietojumu.
+function paraditSpeli() {
+  document.getElementById("sakums").hidden = true;
+  document.getElementById("laukums").hidden = false;
+}
+function paraditSakumu() {
+  document.getElementById("sakums").hidden = false;
+  document.getElementById("laukums").hidden = true;
+}
+</script>
 </body>
+</html>
 </html>
