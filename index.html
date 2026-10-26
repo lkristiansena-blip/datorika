@@ -1,28 +1,33 @@
 <!DOCTYPE html>
-<html>
-<head>
-<title>Speles Nosaukums</title>
+<html><head>
+<title>makšķerēSšana</title>
+<style>button { background-color: #a0d6fa6e; border: none; color: 
+  #0f3f32; padding: 15px 15px; text-align: center; text-decoration:
+   none; display: inline-block; font-size: 16px; margin: 4px 2px; 
+   cursor: pointer;border-radius: 30px; }</style>
 </head>
-<body>
-<h1>Mana spēle</h1>
-<p>Spēles mērķis ir darīt lietas.</p>
+<body style="background-color: #428fa8; color: #0f3f32;"> 
+<h1>zivtiņas</h1>
+<p>Spēles mērķis ir atrast visas zivtiņas.</p>
 <ul>
-  <li>Spēles noteikumi 1</li>
-  <li>Spēles noteikumi 2</li>
-  <li>Spēles noteikumi 3</li>
+  <li>skaties uzmanīgi</li>
+  <li>izmanto pelīti un clikšķini uz zivtiņām</li>
 </ul>
-<section id="sakums">
-  <h2>Sākuma ekrāns</h2>
+
+<section id="sakums" hidden=""></section>
   <button onclick="paraditSpeli()">Sākt spēli</button>
-</section>
-<section id="laukums" hidden>
-  <h2>Spēles ekrāns</h2>
-  <p>Punkti: 0</p>
-  <p>Šeit es ierakstītu spēlētaju, ja man būtu idejas.</p>
+<hr>
+
+
+
+<section id="laukums"><width=360px height="240px"> 
+  <max-width=100% height="auto"></max-width=100%>
+</width=360px></section>
   <button onclick="paraditSakumu()">Atpakaļ</button>
-</section>
+  <p>Punkti: 0</p>
+
+
 <script>
-// Gatavā palīdzība pogām. Šodien maini lapas tekstu un izvietojumu.
 function paraditSpeli() {
   document.getElementById("sakums").hidden = true;
   document.getElementById("laukums").hidden = false;
@@ -32,6 +37,6 @@ function paraditSakumu() {
   document.getElementById("laukums").hidden = true;
 }
 </script>
-</body>
-</html>
-</html>
+
+
+</body></html>
