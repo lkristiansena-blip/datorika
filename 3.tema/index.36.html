@@ -72,15 +72,15 @@ function izveleties(vieta) {
 
   // === 2. UZDEVUMS — MAINI ŠEIT: punktu formula un trīs iznākumu paziņojumi ===
   if (vieta === dargumuVieta) {
-    punkti = 10;
-    zina = "Uzvara! " + speletajs + " atrada dārgumus vietā: " + vieta + "!";
+    punkti = atlikusie * 10 + 15;
+    zina = "Tu noķēri! " + speletajs + " noķēŗa zivis vietā: " + vieta + "!";
     beigas = true;
   } else if (gajieni >= gajienuLimits) {
     punkti = 0;
-    zina = "Spēle galā, " + speletajs + "! Gājieni beigušies.";
+    zina = "Vairs nevari ķert, " + speletajs + "! Gājieni beigušies.";
     beigas = true;
   } else {
-    zina = "Šeit dārgumu nav (" + vieta + "). Atlikuši gājieni: " + atlikusie;
+    zina = "Fiškas vairs nav (" + vieta + "). Atlikuši gājieni: " + atlikusie;
   }
 
   document.getElementById("atbilde").textContent = zina;
